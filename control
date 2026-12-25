@@ -1,0 +1,8 @@
+Package: com.seercheatz.channelredirect
+Name: Seer Channel Redirect
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Opens the Seer Cheatz Telegram channel once when the target app starts.
+Maintainer: Seer Cheatz
+Author: Seer Cheatz
+Section: Tweaks
