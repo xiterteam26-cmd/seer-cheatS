@@ -1,0 +1,29 @@
+name: Build Seer Dylib
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Theos
+        uses: Randomblock1/theos-action@v1
+
+      - name: Build
+        run: make clean package
+
+      - name: Upload Build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Seer-Dylib
+          path: |
+            packages/*.deb
+            .theos/obj/**/*.dylib
